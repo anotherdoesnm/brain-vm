@@ -1,5 +1,8 @@
 # Brain VM
 
+Live: <https://brain-vm.doesnmlab.xyz> (also
+<https://anotherdoesnm.github.io/brain-vm/>)
+
 A browser-based virtual machine with a brain-themed architecture: 256 neurons
 (memory cells with membrane potentials), directed synapses with weights and
 delays, five global neurotransmitter modulators, and its own assembly language
@@ -20,6 +23,9 @@ pure TypeScript VM, with step/run control and a live canvas visualization.
 
 There is no backend, database, auth, or SSR. `npm run build` produces a static
 `dist/` that can be served by any static host.
+
+Deployment is automatic: every push to `main` runs tests, builds the static
+site, and publishes it with GitHub Actions to GitHub Pages.
 
 ## Commands
 
