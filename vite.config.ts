@@ -4,6 +4,8 @@ import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vitest/config";
 
 export default defineConfig({
+  // Relative asset URLs work both at /brain-vm/ and at a custom domain root.
+  base: "./",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
